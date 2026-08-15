@@ -1,0 +1,29 @@
+A Program to show how to configure two spring security configurations with SecurityFilterChain interface:
+Programs:
+* SpringBootSecurityApplication11Application.java
+* AppConfig.java
+* CompanyApiKeyAuthenticationFilter.java
+* CustomUserDetails.java
+* SecurityConfiguration.java
+* UserJwtTokenValidationFilter.java
+* CompanyController.java
+* UserAuthenticationController.java
+* UserController.java
+* CompanyDTO.java
+* UserDTO.java
+* Company.java
+* User.java
+* CompanyRepository.java
+* UserRepository.java
+* CompanyService.java
+* CompanyServiceImpl.java
+* UserAuthenticationService.java
+* UserAuthenticationServiceImpl.java
+* UserService.java
+* UserServiceImpl.java
+* CommonUtil.java
+* JwtServiceUtil.java
+Notes:
+
+Output:
+From main method in SpringBootSecurityApplication11Application class.
